@@ -78,16 +78,16 @@ The Node entry serves both the API and the built `dist/` SPA from one port.
    npm run db:init:remote
    ```
 
-3. Set the admin secret:
-
-   ```bash
-   npx wrangler secret put ADMIN_SECRET
-   ```
-
-4. Deploy:
+3. Deploy the Worker and static assets:
 
    ```bash
    npm run deploy
+   ```
+
+4. Set the admin secret (the Worker now exists, so this attaches cleanly):
+
+   ```bash
+   npx wrangler secret put ADMIN_SECRET
    ```
 
 `wrangler.toml` configures the Worker to serve `dist/` as static assets and
