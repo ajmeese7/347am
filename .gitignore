@@ -1,0 +1,21 @@
+# Deps
+node_modules/
+
+# Build
+dist/
+dist-server/
+dist-worker/
+
+# Secrets
+.wrangler/
+.env
+.env.local
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# M*c users 🤢
+.DS_Store

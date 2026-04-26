@@ -1,0 +1,22 @@
+name = "347am"
+main = "dist-worker/worker.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Static frontend served via assets binding
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "347am"
+# Replace with the ID returned from `wrangler d1 create 347am`
+database_id = "REPLACE_ME"
+
+[vars]
+SHOW_PAST_THOUGHTS = "true"
+
+# Set the admin secret with:
+#   wrangler secret put ADMIN_SECRET

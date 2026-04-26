@@ -1,0 +1,40 @@
+{
+  "name": "347am",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n client,server -c blue,green \"npm:dev:client\" \"npm:dev:server\"",
+    "dev:client": "vite",
+    "dev:server": "tsx watch src/node.ts",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:worker": "vite build && esbuild src/worker.ts --bundle --format=esm --target=es2022 --platform=neutral --conditions=workerd,worker,browser --external:cloudflare:workers --outfile=dist-worker/worker.js",
+    "start": "node dist-server/node.js",
+    "deploy": "npm run build:client && npm run build:worker && wrangler deploy",
+    "db:init:local": "wrangler d1 execute DB --local --file=./schema.sql",
+    "db:init:remote": "wrangler d1 execute DB --remote --file=./schema.sql"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "hono": "^4.6.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241112.0",
+    "@hono/node-server": "^1.13.7",
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "concurrently": "^9.1.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "wrangler": "^4.85.0"
+  }
+}
