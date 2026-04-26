@@ -13,7 +13,7 @@ not_found_handling = "single-page-application"
 binding = "DB"
 database_name = "347am"
 # Replace with the ID returned from `wrangler d1 create 347am`
-database_id = "REPLACE_ME"
+database_id = "6285cd7e-b2e6-45f9-88e2-91406421edc9"
 
 [vars]
 SHOW_PAST_THOUGHTS = "true"
