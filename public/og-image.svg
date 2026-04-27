@@ -19,9 +19,9 @@
   <rect width="1200" height="630" fill="url(#bgVignette)"/>
 
   <!-- moon glow in upper right -->
-  <circle cx="980" cy="140" r="240" fill="url(#moonGlow)"/>
-  <circle cx="980" cy="140" r="42" fill="#e8dba8" opacity="0.85"/>
-  <circle cx="966" cy="128" r="42" fill="#0a0d14" opacity="0.55"/>
+  <circle cx="1000" cy="120" r="220" fill="url(#moonGlow)"/>
+  <circle cx="1000" cy="120" r="38" fill="#e8dba8" opacity="0.85"/>
+  <circle cx="988" cy="110" r="38" fill="#0a0d14" opacity="0.55"/>
 
   <!-- starfield -->
   <g fill="#e8ecf0">
@@ -35,69 +35,60 @@
     <circle cx="680"  cy="95"  r="0.7" opacity="0.45"/>
     <circle cx="770"  cy="240" r="1.0" opacity="0.65"/>
     <circle cx="860"  cy="55"  r="1.2" opacity="0.8"/>
-    <circle cx="1090" cy="260" r="0.9" opacity="0.55"/>
-    <circle cx="1140" cy="100" r="1.1" opacity="0.7"/>
+    <circle cx="1090" cy="240" r="0.9" opacity="0.55"/>
+    <circle cx="1140" cy="80"  r="1.1" opacity="0.7"/>
     <circle cx="55"   cy="320" r="0.8" opacity="0.45"/>
     <circle cx="200"  cy="380" r="1.0" opacity="0.6"/>
-    <circle cx="360"  cy="450" r="0.7" opacity="0.4"/>
+    <circle cx="360"  cy="430" r="0.7" opacity="0.4"/>
     <circle cx="490"  cy="540" r="0.9" opacity="0.5"/>
     <circle cx="640"  cy="500" r="1.1" opacity="0.65"/>
     <circle cx="820"  cy="430" r="0.8" opacity="0.45"/>
     <circle cx="950"  cy="540" r="1.0" opacity="0.6"/>
-    <circle cx="1080" cy="470" r="0.9" opacity="0.5"/>
-    <circle cx="1160" cy="380" r="1.2" opacity="0.7"/>
+    <circle cx="1080" cy="430" r="0.9" opacity="0.5"/>
+    <circle cx="1160" cy="360" r="1.2" opacity="0.7"/>
     <circle cx="120"  cy="490" r="0.7" opacity="0.4"/>
     <circle cx="270"  cy="560" r="1.0" opacity="0.55"/>
     <circle cx="730"  cy="580" r="0.8" opacity="0.45"/>
   </g>
 
-  <!-- the time, monumental, in monospace -->
-  <text x="600" y="330"
+  <!-- the time, in monospace -->
+  <text x="600" y="250"
         text-anchor="middle"
         font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace"
-        font-size="200"
+        font-size="170"
         font-weight="300"
         fill="#e8ecf0"
-        letter-spacing="-4">3:47</text>
+        letter-spacing="-3">3:47</text>
 
   <!-- AM, smaller, in serif italic -->
-  <text x="930" y="330"
+  <text x="880" y="250"
         text-anchor="start"
         font-family="'EB Garamond', Georgia, serif"
-        font-size="64"
+        font-size="56"
         font-style="italic"
         fill="#d9c78a"
         opacity="0.85">AM</text>
 
   <!-- accent rule -->
-  <rect x="450" y="385" width="300" height="1" fill="url(#rule)"/>
+  <rect x="450" y="300" width="300" height="1" fill="url(#rule)"/>
 
-  <!-- subtitle -->
+  <!-- subtitle, larger and easier to read -->
+  <text x="600" y="375"
+        text-anchor="middle"
+        font-family="'EB Garamond', Georgia, serif"
+        font-size="42"
+        font-style="italic"
+        fill="#e8ecf0"
+        opacity="0.92">between three and five in the morning,</text>
   <text x="600" y="430"
         text-anchor="middle"
         font-family="'EB Garamond', Georgia, serif"
-        font-size="26"
+        font-size="42"
         font-style="italic"
-        fill="#c8cfd8"
-        opacity="0.78">between three and five in the morning,</text>
-  <text x="600" y="464"
-        text-anchor="middle"
-        font-family="'EB Garamond', Georgia, serif"
-        font-size="26"
-        font-style="italic"
-        fill="#c8cfd8"
-        opacity="0.78">anyone can leave a thought here.</text>
+        fill="#e8ecf0"
+        opacity="0.92">anyone can leave a thought here.</text>
 
-  <!-- footer caption, monospace, like the prototype -->
-  <text x="600" y="555"
-        text-anchor="middle"
-        font-family="'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace"
-        font-size="13"
-        fill="#d9c78a"
-        opacity="0.55"
-        letter-spacing="4">IN THE DAY, THE DOOR IS LOCKED</text>
-
-  <!-- small corner marks, like a film print -->
+  <!-- film-print corner marks -->
   <g stroke="#d9c78a" stroke-width="1" opacity="0.25" fill="none">
     <path d="M40 40 L40 70 M40 40 L70 40"/>
     <path d="M1160 40 L1160 70 M1160 40 L1130 40"/>
