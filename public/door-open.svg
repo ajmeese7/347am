@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Frame: gold border, dark interior visible as the open doorway -->
+  <rect x="14" y="6" width="36" height="54" rx="1" fill="#0a0d14"/>
+  <rect x="14" y="6" width="36" height="54" rx="1" fill="none" stroke="#d9c78a" stroke-width="2"/>
+  <!-- Door swung open ~70 deg toward viewer, hinged on the left of the frame.
+       Foreshortened: hinge edge full-height, free edge shorter and to the right. -->
+  <polygon points="16,7 26,12 26,52 16,57" fill="#d9c78a"/>
+  <!-- Handle on the swung door, near the free edge -->
+  <circle cx="23" cy="32" r="1.4" fill="#0a0d14"/>
+</svg>

@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 
 // Internal imports
 import { type AppState, type Thought, fetchState, openStream } from "./lib/api.js";
+import { setFavicon } from "./lib/favicon.js";
 import { Clock } from "./components/Clock.js";
 import { Compose } from "./components/Compose.js";
 import { Feed } from "./components/Feed.js";
@@ -39,6 +40,10 @@ export function App() {
     const t = setInterval(refresh, 60_000);
     return () => clearInterval(t);
   }, [state]);
+
+  useEffect(() => {
+    if (state) setFavicon(state.open);
+  }, [state?.open]);
 
   useEffect(() => {
     if (!state) return;
